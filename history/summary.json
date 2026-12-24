@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/novacrm.com.br.ico",
     "slug": "nova-crm",
     "status": "up",
-    "uptime": "99.56%",
+    "uptime": "99.57%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.56%",
-    "time": 411,
-    "timeDay": 486,
-    "timeWeek": 345,
+    "uptimeYear": "99.57%",
+    "time": 410,
+    "timeDay": 339,
+    "timeWeek": 342,
     "timeMonth": 361,
-    "timeYear": 411,
+    "timeYear": 410,
     "dailyMinutesDown": {
       "2026-07-28": 927
     }
